@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Body Measure",
+    "slug": "expo-vision-body-measure",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "bodymeasure",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.phungnlg.bodymeasure",
+      "infoPlist": { "NSCameraUsageDescription": "Body measurement uses the camera." }
+    },
+    "android": {
+      "package": "com.phungnlg.bodymeasure",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "Body measurement uses the camera.",
+          "enableMicrophonePermission": false,
+          "enableFrameProcessors": true
+        }
+      ]
+    ]
+  }
+}
